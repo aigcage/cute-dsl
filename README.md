@@ -2,7 +2,7 @@
 
 本仓库是 [CuTe DSL GPU 编程教程](https://www.aigcage.com/book/cute-dsl/)的配套代码，结合书中的章节讲解 Layout、Tensor、数据搬运、同步、GPU Kernel 与 GEMM 的实现和优化。示例文件名前缀对应书中的节号，例如 `chp6/6-4-3-retile.py` 对应第 6.4.3 节。
 
-**[在线阅读全书](https://www.aigcage.com/book/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/book/cute-dsl/01-introduction.html)** · **[下载 PDF](https://www.aigcage.com/book/cute-dsl/assets/cute-dsl.pdf)**
+**[阅读在线教程](https://www.aigcage.com/book/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/book/cute-dsl/01-introduction.html)**
 
 全书当前版本为 v0.1（2026-11-24），包含 10 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
 
@@ -56,7 +56,7 @@ python appendix/distributed-all-reduce-math.py
 
 ## 版本与引用
 
-在线书和 PDF 的代码链接固定到其发布时对应的提交，方便读者复现当时的示例。仓库 `master` 可能继续更新，请以书中链接所指的版本为准。示例中的验证范围、运行结果和性能结论应结合具体硬件与软件环境理解。
+本仓库目前只有 `master` 分支，教程中的配套代码链接统一指向 `master`。该分支会继续更新；复现实验时，建议记录本地的提交号和软硬件环境。示例中的验证范围、运行结果和性能结论应结合具体硬件与软件环境理解。
 
 书籍作者：杜凌霄 · 联系方式：[aigcage@gmail.com](mailto:aigcage@gmail.com)
 
