@@ -1,10 +1,10 @@
 # CuTe DSL GPU 编程教程：配套代码
 
-本仓库是 [CuTe DSL GPU 编程教程](https://www.aigcage.com/book/cute-dsl/)的配套代码，结合书中的章节讲解 Layout、Tensor、数据搬运、同步、GPU Kernel 与 GEMM 的实现和优化。示例文件名前缀对应书中的节号，例如 `chp6/6-4-3-retile.py` 对应第 6.4.3 节。
+本仓库是 [CuTe DSL GPU 编程教程](https://www.aigcage.com/book/cute-dsl/)的配套代码，结合教程中的章节讲解 Layout、Tensor、数据搬运、同步、GPU Kernel 与 GEMM 的实现和优化。示例文件名前缀对应教程中的节号，例如 `chp6/6-4-3-retile.py` 对应第 6.4.3 节。
 
 **[阅读在线教程](https://www.aigcage.com/book/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/book/cute-dsl/01-introduction.html)**
 
-全书当前版本为 v0.1（2026-11-24），包含 10 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
+教程当前版本为 v0.1（2026-11-24），包含 10 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
 
 ## 示例目录
 
@@ -19,9 +19,9 @@
 | [chp8](chp8) | 分块 GEMM、MMA 和 tcgen05 | [第 8 章：GEMM](https://www.aigcage.com/book/cute-dsl/08-gemm.html) |
 | [chp9](chp9) | Grouped GEMM 描述符 | [第 9 章：GEMM 优化基础设施](https://www.aigcage.com/book/cute-dsl/09-gemm-infrastructure.html) |
 | [chp10](chp10) | GEMM 优化模型与基准 | [第 10 章：GEMM 优化](https://www.aigcage.com/book/cute-dsl/10-gemm-optimization.html) |
-| [appendix](appendix) | 分布式 all-reduce 数学模型 | [全书目录与附录](https://www.aigcage.com/book/cute-dsl/) |
+| [appendix](appendix) | 分布式 all-reduce 数学模型 | [目录与附录](https://www.aigcage.com/book/cute-dsl/) |
 
-[第 3 章：Layout 基础](https://www.aigcage.com/book/cute-dsl/03-layout.html)结合其他章节的示例讲解，不设单独的代码目录。完整的程序与章节对应关系也可在在线书附录 A 中查阅。
+[第 3 章：Layout 基础](https://www.aigcage.com/book/cute-dsl/03-layout.html)结合其他章节的示例讲解，不设单独的代码目录。完整的程序与章节对应关系也可在教程附录 A 中查阅。
 
 ## 环境准备
 
@@ -58,6 +58,6 @@ python appendix/distributed-all-reduce-math.py
 
 本仓库目前只有 `master` 分支，教程中的配套代码链接统一指向 `master`。该分支会继续更新；复现实验时，建议记录本地的提交号和软硬件环境。示例中的验证范围、运行结果和性能结论应结合具体硬件与软件环境理解。
 
-书籍作者：杜凌霄 · 联系方式：[aigcage@gmail.com](mailto:aigcage@gmail.com)
+作者：杜凌霄 · 联系方式：[aigcage@gmail.com](mailto:aigcage@gmail.com)
 
-© 2026 杜凌霄。书中原创文字与图表欢迎转载和分享，请注明作者、书名和原文链接。第三方内容及代码遵循各自的许可和文件中的版权声明。
+© 2026 杜凌霄。教程中的原创文字与图表欢迎转载和分享，请注明作者、教程名称和原文链接。第三方内容及代码遵循各自的许可和文件中的版权声明。
