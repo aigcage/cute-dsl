@@ -1,8 +1,8 @@
 # CuTe DSL GPU 编程教程：配套代码
 
-本仓库是 [CuTe DSL GPU 编程教程](https://www.aigcage.com/book/cute-dsl/)的配套代码，结合教程中的章节讲解 Layout、Tensor、数据搬运、同步、GPU Kernel 与 GEMM 的实现和优化。示例文件名前缀对应教程中的节号，例如 `chp6/6-4-3-retile.py` 对应第 6.4.3 节。
+本仓库是 [CuTe DSL GPU 编程教程](https://www.aigcage.com/tutorial/cute-dsl/)的配套代码，结合教程中的章节讲解 Layout、Tensor、数据搬运、同步、GPU Kernel 与 GEMM 的实现和优化。示例文件名前缀对应教程中的节号，例如 `chp6/6-4-3-retile.py` 对应第 6.4.3 节。
 
-**[阅读在线教程](https://www.aigcage.com/book/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/book/cute-dsl/01-introduction.html)**
+**[阅读在线教程](https://www.aigcage.com/tutorial/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/tutorial/cute-dsl/01-introduction.html)**
 
 教程当前版本为 v0.1（2026-11-24），包含 10 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
 
@@ -10,18 +10,18 @@
 
 | 目录 | 对应内容 | 阅读入口 |
 | --- | --- | --- |
-| [chp1](chp1) | 入门、向量加法 | [第 1 章：CuTe DSL 入门](https://www.aigcage.com/book/cute-dsl/01-introduction.html) |
-| [chp2](chp2) | JIT、CUDA Graph 和 AOT | [第 2 章：基本语法与程序结构](https://www.aigcage.com/book/cute-dsl/02-cute-dsl-syntax.html) |
-| [chp4](chp4) | Layout Algebra | [第 4 章：Layout Algebra](https://www.aigcage.com/book/cute-dsl/04-layout-algebra.html) |
-| [chp5](chp5) | Tensor、分区与归约 | [第 5 章：Tensor](https://www.aigcage.com/book/cute-dsl/05-tensor.html) |
-| [chp6](chp6) | Copy、TMA、Pipeline 和 Swizzle | [第 6 章：Copy](https://www.aigcage.com/book/cute-dsl/06-copy.html) |
-| [chp7](chp7) | 转置、距离计算与 Kernel 优化 | [第 7 章：普通 Kernel 的性能优化](https://www.aigcage.com/book/cute-dsl/07-kernel-optimization.html) |
-| [chp8](chp8) | 分块 GEMM、MMA 和 tcgen05 | [第 8 章：GEMM](https://www.aigcage.com/book/cute-dsl/08-gemm.html) |
-| [chp9](chp9) | Grouped GEMM 描述符 | [第 9 章：GEMM 优化基础设施](https://www.aigcage.com/book/cute-dsl/09-gemm-infrastructure.html) |
-| [chp10](chp10) | GEMM 优化模型与基准 | [第 10 章：GEMM 优化](https://www.aigcage.com/book/cute-dsl/10-gemm-optimization.html) |
-| [appendix](appendix) | 分布式 all-reduce 数学模型 | [目录与附录](https://www.aigcage.com/book/cute-dsl/) |
+| [chp1](chp1) | 入门、向量加法 | [第 1 章：CuTe DSL 入门](https://www.aigcage.com/tutorial/cute-dsl/01-introduction.html) |
+| [chp2](chp2) | JIT、CUDA Graph 和 AOT | [第 2 章：基本语法与程序结构](https://www.aigcage.com/tutorial/cute-dsl/02-cute-dsl-syntax.html) |
+| [chp4](chp4) | Layout Algebra | [第 4 章：Layout Algebra](https://www.aigcage.com/tutorial/cute-dsl/04-layout-algebra.html) |
+| [chp5](chp5) | Tensor、分区与归约 | [第 5 章：Tensor](https://www.aigcage.com/tutorial/cute-dsl/05-tensor.html) |
+| [chp6](chp6) | Copy、TMA、Pipeline 和 Swizzle | [第 6 章：Copy](https://www.aigcage.com/tutorial/cute-dsl/06-copy.html) |
+| [chp7](chp7) | 转置、距离计算与 Kernel 优化 | [第 7 章：普通 Kernel 的性能优化](https://www.aigcage.com/tutorial/cute-dsl/07-kernel-optimization.html) |
+| [chp8](chp8) | 分块 GEMM、MMA 和 tcgen05 | [第 8 章：GEMM](https://www.aigcage.com/tutorial/cute-dsl/08-gemm.html) |
+| [chp9](chp9) | Grouped GEMM 描述符 | [第 9 章：GEMM 优化基础设施](https://www.aigcage.com/tutorial/cute-dsl/09-gemm-infrastructure.html) |
+| [chp10](chp10) | GEMM 优化模型与基准 | [第 10 章：GEMM 优化](https://www.aigcage.com/tutorial/cute-dsl/10-gemm-optimization.html) |
+| [appendix](appendix) | 分布式 all-reduce 数学模型 | [目录与附录](https://www.aigcage.com/tutorial/cute-dsl/) |
 
-[第 3 章：Layout 基础](https://www.aigcage.com/book/cute-dsl/03-layout.html)结合其他章节的示例讲解，不设单独的代码目录。完整的程序与章节对应关系也可在教程附录 A 中查阅。
+[第 3 章：Layout 基础](https://www.aigcage.com/tutorial/cute-dsl/03-layout.html)结合其他章节的示例讲解，不设单独的代码目录。完整的程序与章节对应关系也可在教程附录 A 中查阅。
 
 ## 环境准备
 
