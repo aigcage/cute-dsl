@@ -4,9 +4,11 @@
 
 **[阅读在线教程](https://www.aigcage.com/tutorial/cute-dsl/)** · **[从第 1 章开始](https://www.aigcage.com/tutorial/cute-dsl/01-introduction.html)**
 
-在线教程更新于 2026-11-30，包含 10 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
+在线教程更新于 2026-12-02，包含 11 章和两个附录。建议结合正文中的数据布局、线程分工和计算过程阅读代码；每个示例的具体输入、输出和设备要求以文件及对应章节为准。
 
 ## 示例目录
+
+[查看按小节排列的全部示例](EXAMPLE-INDEX.md)。
 
 | 目录 | 对应内容 | 阅读入口 |
 | --- | --- | --- |
@@ -19,6 +21,7 @@
 | [chp8](chp8) | 分块 GEMM、MMA 和 tcgen05 | [第 8 章：GEMM](https://www.aigcage.com/tutorial/cute-dsl/08-gemm.html) |
 | [chp9](chp9) | Grouped GEMM 描述符 | [第 9 章：GEMM 优化基础设施](https://www.aigcage.com/tutorial/cute-dsl/09-gemm-infrastructure.html) |
 | [chp10](chp10) | GEMM 优化模型与基准 | [第 10 章：GEMM 优化](https://www.aigcage.com/tutorial/cute-dsl/10-gemm-optimization.html) |
+| [chp11](chp11) | FlashAttention-4 教学示例与 MLA 解码 | [第 11 章：解读 FlashAttention-4](https://www.aigcage.com/tutorial/cute-dsl/11-flashattention4.html) |
 | [appendix](appendix) | 分布式 all-reduce 数学模型 | [目录与附录](https://www.aigcage.com/tutorial/cute-dsl/) |
 
 [第 3 章：Layout 基础](https://www.aigcage.com/tutorial/cute-dsl/03-layout.html)结合其他章节的示例讲解，不设单独的代码目录。完整的程序与章节对应关系也可在教程附录 A 中查阅。
